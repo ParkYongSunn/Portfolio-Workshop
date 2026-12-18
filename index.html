@@ -99,12 +99,13 @@
 
         <!-- 1. 지출 절약 챌린지 -->
         <article class="card">
+          <img class="thumb" src="images/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202026-11-20%20102729.png" alt="지출 절약 챌린지 화면" loading="lazy">
           <header class="card-head">
-            <h3>지출 절약 챌린지 — 모의 결제 서버</h3>
+            <h3>지출 절약 챌린지</h3>
             <span class="badge">팀장 · 백엔드</span>
           </header>
-          <p class="meta">팀장 (문서 및 모의 결제 API 개발 담당) · Java · Spring Boot</p>
-          <p class="summary">가계부 서버에 결제 이벤트를 보내 주는 <strong>가짜 결제사 서버</strong>입니다. 실제 카드사 연동 없이 결제 흐름을 테스트할 수 있도록 통장·입금·결제 API 8개와, 본 서버로 보내는 결제 승인·취소 전송을 구현했습니다.</p>
+          <p class="meta">모의 결제 서버 · 팀장 (문서 및 모의 결제 API 개발)</p>
+          <p class="summary">가계부 서버에 결제 이벤트를 보내는 <strong>가짜 결제사 서버</strong>입니다. 통장·결제 API 8개와 서버 간 승인·취소 전송을 구현했습니다.</p>
           <ul class="tags small"><li>Java</li><li>Spring Boot</li><li>Spring Data JPA</li><li>MySQL</li><li>Docker</li><li>JUnit 5</li><li>Mockito</li><li>Git/GitHub</li></ul>
 
           <div class="block">
@@ -182,12 +183,13 @@
         <!-- 2. 내적친밀감 (MM) -->
         <!-- TODO: 트러블 슈팅 내용은 초안입니다. 실제 겪은 상황에 맞게 확인·수정하세요. -->
         <article class="card">
+          <img class="thumb" src="images/2%EC%B0%A8%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EA%B1%B0%EC%A7%80%EB%83%A5%EC%9D%B4_%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B5%AC%EC%84%B1%EB%8F%84_%EC%83%81%EC%84%B8.png" alt="시스템 구성도" loading="lazy">
           <header class="card-head">
             <h3>MM (매일마다)</h3>
             <span class="badge">프론트엔드</span>
           </header>
           <p class="meta">2024.09 ~ 2024.12 · 팀 내적친밀감 (백엔드 3 · 프론트엔드 1) · PC 웹</p>
-          <p class="summary">소비자의 시간 관리와 목표 달성을 돕는 웹 서비스. 뽀모도로 타이머, 아이젠하워 매트릭스, 투두리스트, 자체 로그인 기능을 제공합니다.</p>
+          <p class="summary">시간 관리와 목표 달성을 돕는 웹 서비스입니다. 뽀모도로 타이머, 아이젠하워 매트릭스, 투두리스트, 로그인을 제공합니다.</p>
           <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git/GitHub</li><li>Figma</li></ul>
 
           <div class="block">
@@ -227,6 +229,7 @@
         <!-- 3. AI 레시피 추천 -->
         <!-- TODO: 트러블 슈팅 내용은 초안입니다. 실제 겪은 상황에 맞게 확인·수정하세요. -->
         <article class="card">
+          <img class="thumb" src="images/K-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20(%ED%95%99%EC%83%9D%20%EC%A0%9C%EC%95%88%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8).png" alt="K-프로젝트 화면" loading="lazy">
           <header class="card-head">
             <h3>AI 레시피 추천 사이트</h3>
             <span class="badge">프론트엔드</span>
@@ -376,7 +379,7 @@
       var detail = document.createElement("div");
       detail.className = "detail";
       Array.prototype.slice.call(card.children).forEach(function (el) {
-        if (!el.matches(".card-head, .meta, .summary, .tags")) detail.appendChild(el);
+        if (!el.matches(".thumb, .card-head, .meta, .summary, .tags")) detail.appendChild(el);
       });
       card.appendChild(detail);
 
@@ -390,7 +393,7 @@
 
       function open() {
         dialogBody.innerHTML = "";
-        ["card-head", "meta", "summary"].forEach(function (c) {
+        ["thumb", "card-head", "meta", "summary"].forEach(function (c) {
           var el = card.querySelector("." + c);
           if (el) dialogBody.appendChild(el.cloneNode(true));
         });
