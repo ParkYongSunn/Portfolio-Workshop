@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="소통을 추구하는 백엔드 개발자 박용선의 포트폴리오">
+  <title>박용선 | 백엔드 개발자 포트폴리오</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // 깜빡임 방지: 렌더 전에 저장된 테마 적용
+    (function () {
+      var t = localStorage.getItem('theme') ||
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#home" class="logo">박용선</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="다크/라이트 모드 전환">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 프로필 -->
+    <section id="home" class="section hero">
+      <div class="container">
+        <p class="eyebrow">Backend Developer</p>
+        <h1>안녕하세요,<br>소통을 추구하는<br><span class="accent">백엔드 개발자 박용선</span>입니다.</h1>
+        <p class="lead">Java · C++ · Spring Boot · MySQL</p>
+
+        <ul class="contact-chips">
+          <li><a href="mailto:qkrcin7544@gmail.com">✉ qkrcin7544@gmail.com</a></li>
+          <li><a href="https://github.com/ParkYongSunn" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://velog.io/@cin7544/posts" target="_blank" rel="noopener">Velog</a></li>
+          <li><a href="https://qkrcin7544.tistory.com/" target="_blank" rel="noopener">Tistory</a></li>
+        </ul>
+
+        <a href="#projects" class="btn">프로젝트 보러가기 <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <!-- About: 학력 / 활동 / 봉사 -->
+    <section id="about" class="section alt">
+      <div class="container">
+        <p class="section-label">01 — About</p>
+        <h2>학력과 활동</h2>
+
+        <div class="timeline-group reveal">
+          <h3>Education</h3>
+          <ul class="timeline">
+            <li><time>2020.03 ~ 2027.03</time><span>강남대학교 졸업 예정</span></li>
+            <li><time>2017.03 ~ 2020.02</time><span>서울 경일고등학교 졸업</span></li>
+          </ul>
+        </div>
+
+        <div class="timeline-group reveal">
+          <h3>Activities</h3>
+          <ul class="timeline">
+            <li><time>2024.10</time><span>소프트웨어응용학부 VR 전시회 진행 총괄</span></li>
+            <li><time>2024.02 ~ 2025.02</time><span>가상현실 동아리 “Motiv” 부회장</span></li>
+            <li><time>2023.11</time><span>소프트웨어응용학부 VR 전시회 진행 보조</span></li>
+            <li><time>2023.07</time><span>하계 창업 캠프 보조</span></li>
+            <li><time>2023.03 ~ 2024.02</time><span>가상현실 동아리 “Motiv” 임원</span></li>
+          </ul>
+        </div>
+
+        <div class="timeline-group reveal">
+          <h3>Volunteer</h3>
+          <ul class="timeline">
+            <li><time>2023.07.24 ~ 26</time><span>초·중·고 교육과정 연계 학습 재능기부 봉사</span></li>
+            <li><time>2017.04 ~ 2017.11</time><span>장애인 대상 프로그램 기획 및 실천 동아리 운영</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container projects-wide">
+        <p class="section-label">02 — Projects</p>
+        <div class="section-head">
+          <h2>프로젝트</h2>
+          <div class="arrows">
+            <button type="button" class="arrow" id="prev" aria-label="이전 프로젝트">←</button>
+            <button type="button" class="arrow" id="next" aria-label="다음 프로젝트">→</button>
+          </div>
+        </div>
+        <p class="hint">옆으로 넘기고, 카드를 눌러 상세 내용을 확인하세요.</p>
+        <div class="track" id="project-track">
+
+        <!-- 1. 지출 절약 챌린지 -->
+        <article class="card">
+          <header class="card-head">
+            <h3>지출 절약 챌린지 — 모의 결제 서버</h3>
+            <span class="badge">팀장 · 백엔드</span>
+          </header>
+          <p class="meta">팀장 (문서 및 모의 결제 API 개발 담당) · Java · Spring Boot</p>
+          <p class="summary">가계부 서버에 결제 이벤트를 보내 주는 <strong>가짜 결제사 서버</strong>입니다. 실제 카드사 연동 없이 결제 흐름을 테스트할 수 있도록 통장·입금·결제 API 8개와, 본 서버로 보내는 결제 승인·취소 전송을 구현했습니다.</p>
+          <ul class="tags small"><li>Java</li><li>Spring Boot</li><li>Spring Data JPA</li><li>MySQL</li><li>Docker</li><li>JUnit 5</li><li>Mockito</li><li>Git/GitHub</li></ul>
+
+          <div class="block">
+            <h4>성과 — 두 서버 연결 과정의 트랜잭션 세분화</h4>
+            <p class="note">승인 전송의 응답 종류마다 결제 상태와 망취소(승인 되돌리기) 여부를 다르게 처리했습니다.</p>
+            <table class="tbl">
+              <thead><tr><th>본 서버 응답</th><th>결제 상태</th><th>잔액</th><th>망취소</th></tr></thead>
+              <tbody>
+                <tr><td>2xx</td><td>APPROVED</td><td>차감</td><td>—</td></tr>
+                <tr><td>4xx · 5xx</td><td>FAILED</td><td>그대로</td><td>안 함</td></tr>
+                <tr><td>응답 시간 초과</td><td>FAILED</td><td>그대로</td><td><strong>1회 전송</strong></td></tr>
+                <tr><td>연결 실패</td><td>FAILED</td><td>그대로</td><td>안 함</td></tr>
+                <tr><td>잔액 부족</td><td>REJECTED</td><td>그대로</td><td>전송 안 함</td></tr>
+              </tbody>
+            </table>
+            <ul class="bullets">
+              <li>단위·컨트롤러 테스트 <strong>80개</strong>, Testcontainers(MySQL) 통합 테스트 <strong>15개</strong> 작성</li>
+              <li>상태 전이 규칙을 엔티티 안에 두어 잘못된 전이는 항상 409로 차단</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h4>트러블 슈팅</h4>
+
+            <div class="ts">
+              <h5>1. 전송이 중단돼도 전달된 것으로 처리되는 트랜잭션 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>본 서버가 꺼져 있거나 연결이 거부돼도 응답 시간 초과로 처리해 망취소를 보냈습니다. 닿지도 않은 요청을 되돌리려다 대기 시간과 의미 없는 호출 기록만 늘었고, 실패 원인도 잘못 기록됐습니다.</dd></div>
+                <div><dt>원인</dt><dd>연결 거부·시간 초과를 하나의 예외로 묶어 처리했습니다. 응답 시간 초과는 “닿았는지 모름”이라 되돌려야 하지만, 연결 실패는 “닿지 못함이 확실”해서 되돌릴 것이 없습니다.</dd></div>
+                <div><dt>해결</dt><dd>실패 사유를 <code>TIMEOUT</code> / <code>UNREACHABLE</code> / <code>REJECTED</code> / <code>ERROR</code>로 나누고, 예외의 원인을 따라가 연결 단계 실패와 응답 시간 초과를 구분했습니다. 망취소는 <strong>응답 시간 초과일 때만 1회</strong> 보냅니다. 판단이 애매한 경우는 안전한 쪽(망취소 전송)으로 두었습니다.</dd></div>
+                <div><dt>결과</dt><dd>두 서버의 결제 상태가 어긋나는 경로를 줄였고, 분기별로 단위·통합 테스트를 작성해 검증했습니다.</dd></div>
+              </dl>
+            </div>
+
+            <div class="ts">
+              <h5>2. 동시 승인 · 트랜잭션 동작을 손으로만 확인하던 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>같은 결제의 동시 승인, 실패 시 롤백·커밋 같은 동작은 Mockito 단위 테스트로 검증할 수 없어 수동 확인에 의존했습니다.</dd></div>
+                <div><dt>원인</dt><dd>이 로직은 실제 DB의 행 잠금과 트랜잭션에서만 동작이 정해집니다. 스키마가 MySQL 전용 기능을 써서 H2로 대체할 수도 없었습니다.</dd></div>
+                <div><dt>해결</dt><dd>결제·통장 행을 <code>SELECT ... FOR UPDATE</code>로 잠그고, 데드락을 막기 위해 <strong>결제 → 통장 순서</strong>로 통일했습니다. Testcontainers로 실제 MySQL을 띄워 동시 요청 테스트를 작성했습니다.</dd></div>
+                <div><dt>결과</dt><dd>같은 결제 3건을 동시에 승인해도 전송 1회·차감 1번이었고, 같은 통장의 두 결제를 동시에 승인해도 잔액이 음수가 되지 않았습니다. 테스트가 실제로 잡아내는지 보려고 <code>@Lock</code>을 일부러 제거해 실패하는 것까지 확인했습니다.</dd></div>
+              </dl>
+            </div>
+
+            <div class="ts">
+              <h5>3. DB가 없으면 빌드가 실패하는 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>MySQL 컨테이너와 <code>.env</code>가 없으면 <code>./gradlew build</code>가 실패해, 처음 내려받은 팀원이 바로 빌드할 수 없었습니다.</dd></div>
+                <div><dt>원인</dt><dd>개발용 DB에 직접 연결하는 통합 테스트가 일반 테스트와 같은 태스크로 실행됐습니다.</dd></div>
+                <div><dt>해결</dt><dd>통합 테스트에 태그를 달아 <code>test</code>와 <code>integrationTest</code> 태스크로 분리하고, 통합 테스트는 개발 DB 대신 테스트용 컨테이너를 쓰게 바꿨습니다.</dd></div>
+                <div><dt>결과</dt><dd>Docker와 DB 없이도 <code>build</code>가 통과하고, 개발용 DB가 테스트 데이터로 오염되지 않습니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="block">
+            <h4>소통 · 협업</h4>
+            <ul class="bullets">
+              <li>결제 연동 담당 팀원과 승인·취소 요청 형식(결제 시각, 취소 경로, API 키 공유)을 맞췄습니다.</li>
+              <li>통장 연결 때 필요하다는 요청에 따라 통장 조회 API를 추가하고, 본 서버 없이도 테스트할 수 있게 stub 프로필과 HTTP 테스트 모음을 제공했습니다.</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h4>회고 · 개선할 점</h4>
+            <ul class="bullets">
+              <li>일어날 수 있는 문제들을 미리 정의할 필요가 있다는 점을 배웠습니다. 타임아웃·연결 실패·중복 요청을 설계 단계에서 나눠 두면 구현과 테스트가 훨씬 수월했습니다.</li>
+              <li>외부 호출이 트랜잭션 안에 있어 응답을 기다리는 동안 DB 잠금이 유지되고, 승인 성공 후 내부 DB 반영이 실패하면 두 서버가 어긋날 수 있습니다. 한계를 통합 테스트로 재현해 두었고, 상태 분리(<code>PROCESSING</code>)와 보상 취소가 다음 과제입니다.</li>
+            </ul>
+          </div>
+
+          <p class="links"><a href="https://github.com/ParkYongSunn" target="_blank" rel="noopener">GitHub →</a></p>
+        </article>
+
+        <!-- 2. 내적친밀감 (MM) -->
+        <!-- TODO: 트러블 슈팅 내용은 초안입니다. 실제 겪은 상황에 맞게 확인·수정하세요. -->
+        <article class="card">
+          <header class="card-head">
+            <h3>MM (매일마다)</h3>
+            <span class="badge">프론트엔드</span>
+          </header>
+          <p class="meta">2024.09 ~ 2024.12 · 팀 내적친밀감 (백엔드 3 · 프론트엔드 1) · PC 웹</p>
+          <p class="summary">소비자의 시간 관리와 목표 달성을 돕는 웹 서비스. 뽀모도로 타이머, 아이젠하워 매트릭스, 투두리스트, 자체 로그인 기능을 제공합니다.</p>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git/GitHub</li><li>Figma</li></ul>
+
+          <div class="block">
+            <h4>소통 · 협업</h4>
+            <ul class="bullets">
+              <li>프론트엔드 1명, 백엔드 3명 구조라 화면 요구사항과 API 형식을 맞추는 일이 핵심이었습니다.</li>
+              <li>백엔드 API가 완성되기 전에는 임시 데이터로 화면을 먼저 만들어, 서로의 작업을 기다리지 않도록 진행했습니다.</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h4>트러블 슈팅</h4>
+            <div class="ts">
+              <h5>1. 탭이 비활성화되면 뽀모도로 타이머가 느려지는 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>다른 탭을 보는 동안 타이머가 실제 시간보다 늦게 흘렀습니다.</dd></div>
+                <div><dt>원인</dt><dd>브라우저가 비활성 탭의 <code>setInterval</code> 실행 빈도를 낮추는데, 호출 횟수만큼 1초씩 차감하는 방식이었습니다.</dd></div>
+                <div><dt>해결</dt><dd>시작 시각을 기록하고, 매 틱마다 현재 시각과의 차이로 남은 시간을 계산하도록 변경했습니다.</dd></div>
+              </dl>
+            </div>
+            <div class="ts">
+              <h5>2. 백엔드 완성 전 화면 개발이 멈추는 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>프론트엔드가 1명이라 로그인·투두 API가 나오기 전까지 화면 작업이 막혔습니다.</dd></div>
+                <div><dt>원인</dt><dd>API 응답 형식이 정해지지 않은 채로 개발을 시작했습니다.</dd></div>
+                <div><dt>해결</dt><dd>팀과 요청/응답 형식을 먼저 합의하고, 그 형식의 가짜 데이터로 화면을 만든 뒤 실제 API로 교체했습니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="block">
+            <h4>회고</h4>
+            <p>기획한 기능을 모두 완성하지 못하고 시간 부족으로 기능을 줄였습니다. 일정 초반에 우선순위를 정하고 팀과 공유하는 일이 중요하다는 것을 배웠습니다.</p>
+          </div>
+        </article>
+
+        <!-- 3. AI 레시피 추천 -->
+        <!-- TODO: 트러블 슈팅 내용은 초안입니다. 실제 겪은 상황에 맞게 확인·수정하세요. -->
+        <article class="card">
+          <header class="card-head">
+            <h3>AI 레시피 추천 사이트</h3>
+            <span class="badge">프론트엔드</span>
+          </header>
+          <p class="meta">2024.03 ~ 2024.05 · 팀 모티브 1팀 (백엔드 2 · 프론트엔드 2) · PC 웹</p>
+          <p class="summary">인공지능을 활용해 요리 선택의 폭을 넓혀 주는 레시피 추천 사이트입니다.</p>
+          <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>ChatGPT</li><li>Git/GitHub</li><li>Figma</li></ul>
+
+          <div class="block">
+            <h4>소통 · 협업</h4>
+            <ul class="bullets">
+              <li>프론트엔드 2명이 Figma로 화면 설계를 먼저 맞추고 역할을 나눠 작업했습니다.</li>
+              <li>백엔드 팀과 데이터 형식을 맞추며, ChatGPT 연동 결과를 화면에 보여주는 부분을 함께 조율했습니다.</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h4>트러블 슈팅</h4>
+            <div class="ts">
+              <h5>1. AI 응답 형식이 매번 달라 화면이 깨지는 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>당시 ChatGPT는 같은 질문에도 재료·조리 순서의 표기가 달라, 화면에 그대로 출력하면 레이아웃이 깨졌습니다.</dd></div>
+                <div><dt>원인</dt><dd>응답이 정해진 구조 없이 자유로운 문장으로 돌아왔습니다.</dd></div>
+                <div><dt>해결</dt><dd>프롬프트에 출력 형식(재료 / 조리 순서)을 구체적으로 지정하고, 형식이 어긋난 응답은 예외 처리해 안내 문구를 보여주도록 했습니다.</dd></div>
+              </dl>
+            </div>
+            <div class="ts">
+              <h5>2. AI가 생성한 코드를 그대로 쓰면 오류가 나는 문제</h5>
+              <dl class="info compact">
+                <div><dt>문제</dt><dd>AI가 준 코드가 동작하지 않거나, 프로젝트 구조와 맞지 않는 경우가 있었습니다.</dd></div>
+                <div><dt>원인</dt><dd>AI는 우리 프로젝트의 전체 맥락을 모른 채 일부 코드만 만들어 주었습니다.</dd></div>
+                <div><dt>해결</dt><dd>코드를 그대로 붙이지 않고 동작을 이해한 뒤 필요한 부분만 가져와 수정했고, 팀원과 코드 리뷰로 한 번 더 확인했습니다.</dd></div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="block">
+            <h4>회고</h4>
+            <p>처음 기획한 기능을 모두 완성하지 못하고 시간 부족으로 품질과 기능을 줄였습니다. AI는 결과를 검증하는 사람이 있어야 쓸 수 있는 도구임을 느꼈습니다.</p>
+          </div>
+
+          <p class="links"><a href="https://github.com/sleepyMS/Smart-Ai-Cook" target="_blank" rel="noopener">GitHub →</a></p>
+        </article>
+
+        <!-- 4. 언리얼 엔진 -->
+        <article class="card">
+          <header class="card-head">
+            <h3>3D FPS 게임 (언리얼 엔진)</h3>
+            <span class="badge">게임 프로그래밍</span>
+          </header>
+          <p class="meta">2024.09 ~ 2024.11 · 팀 모티브 2팀 (게임 프로그래밍 2) · PC</p>
+          <p class="summary">스테이지마다 등장하는 몬스터를 처치하고 최종 보스를 잡는 3D FPS 게임입니다.</p>
+          <ul class="tags small"><li>Unreal Engine</li><li>Blueprint</li><li>Git/GitHub</li><li>Google Drive</li></ul>
+
+          <div class="block">
+            <h4>회고</h4>
+            <ul class="bullets">
+              <li>공부 기간이 짧아 블루프린트 숙련도가 부족했습니다.</li>
+              <li>시네마틱 영상의 완성도가 아쉬웠습니다.</li>
+            </ul>
+          </div>
+
+          <p class="links">
+            <a href="https://github.com/KJHHHHHHH123/desktop-tutorial/tree/master" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://www.youtube.com/watch?v=HDkiPOlvsjM" target="_blank" rel="noopener">영상 →</a>
+          </p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <p class="section-label">03 — Tech Stack</p>
+        <h2>기술 스택</h2>
+
+        <div class="skill-groups reveal">
+          <div class="skill-group">
+            <h3>Language</h3>
+            <ul class="tags"><li>Java</li><li>C++</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Framework</h3>
+            <ul class="tags"><li>Spring Boot</li><li>Spring Data JPA</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Database</h3>
+            <ul class="tags"><li>MySQL</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Engine</h3>
+            <ul class="tags"><li>Unreal Engine</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul class="tags"><li>Git/GitHub</li><li>Docker</li><li>JUnit 5</li><li>Mockito</li><li>Figma</li><li>Notion</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <p class="section-label">04 — Contact</p>
+        <h2>연락처</h2>
+        <p class="lead">취업 준비 기간은 2027~2028년입니다. 편하게 연락 주세요.</p>
+        <ul class="contact-list">
+          <li><strong>Email</strong><a href="mailto:qkrcin7544@gmail.com">qkrcin7544@gmail.com</a></li>
+          <li><strong>GitHub</strong><a href="https://github.com/ParkYongSunn" target="_blank" rel="noopener">github.com/ParkYongSunn</a></li>
+          <li><strong>Velog</strong><a href="https://velog.io/@cin7544/posts" target="_blank" rel="noopener">velog.io/@cin7544</a></li>
+          <li><strong>Tistory</strong><a href="https://qkrcin7544.tistory.com/" target="_blank" rel="noopener">qkrcin7544.tistory.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 박용선</p>
+  </footer>
+
+  <dialog id="project-dialog" aria-label="프로젝트 상세">
+    <button type="button" class="dialog-close" id="dialog-close" aria-label="닫기">✕</button>
+    <div class="dialog-body" id="dialog-body"></div>
+  </dialog>
+
+  <script>
+    // 다크/라이트 전환
+    var root = document.documentElement;
+    document.getElementById('theme-toggle').addEventListener('click', function () {
+      var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      localStorage.setItem('theme', next);
+    });
+
+    // 프로젝트 카드: 요약만 남기고 나머지는 상세(모달)로
+    var dialog = document.getElementById("project-dialog");
+    var dialogBody = document.getElementById("dialog-body");
+    var track = document.getElementById("project-track");
+
+    document.querySelectorAll("#project-track .card").forEach(function (card) {
+      var detail = document.createElement("div");
+      detail.className = "detail";
+      Array.prototype.slice.call(card.children).forEach(function (el) {
+        if (!el.matches(".card-head, .meta, .summary, .tags")) detail.appendChild(el);
+      });
+      card.appendChild(detail);
+
+      var more = document.createElement("span");
+      more.className = "more";
+      more.textContent = "자세히 보기 +";
+      card.appendChild(more);
+
+      card.tabIndex = 0;
+      card.setAttribute("role", "button");
+
+      function open() {
+        dialogBody.innerHTML = "";
+        ["card-head", "meta", "summary"].forEach(function (c) {
+          var el = card.querySelector("." + c);
+          if (el) dialogBody.appendChild(el.cloneNode(true));
+        });
+        dialogBody.appendChild(detail.cloneNode(true));
+        dialogBody.scrollTop = 0;
+        dialog.showModal();
+        dialog.scrollTop = 0;
+      }
+      card.addEventListener("click", open);
+      card.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+      });
+    });
+
+    document.getElementById("dialog-close").addEventListener("click", function () { dialog.close(); });
+    dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
+
+    // 좌우 이동 버튼
+    function slide(dir) {
+      var card = track.querySelector(".card");
+      track.scrollBy({ left: dir * (card.offsetWidth + 20), behavior: "smooth" });
+    }
+    document.getElementById("prev").addEventListener("click", function () { slide(-1); });
+    document.getElementById("next").addEventListener("click", function () { slide(1); });
+
+    // 스크롤 시 부드럽게 나타나기
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  </script>
+</body>
+</html>
